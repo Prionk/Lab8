@@ -23,6 +23,9 @@ using namespace std;
 
 int main()
 {
-
+    string name;
+    string number;
+    string movie;
+    string date;
     return 0;
 }
