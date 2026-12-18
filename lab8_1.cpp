@@ -6,6 +6,6 @@ int main() {
     double output;
 
     output = a - double(b)/c;
-    count << output: << output << \n;
+    cout << "output: " << output << "\n";
     return 0;
 }
