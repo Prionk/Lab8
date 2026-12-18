@@ -3,6 +3,7 @@ using namespace std;
 
 char before(char x){
 	//Write your function definition here
+	return (x>='A' && x<='Z'? (x=='A'? 'Z' : x-1) : '0');
 }
 
 int main(){
